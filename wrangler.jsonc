@@ -1,4 +1,4 @@
-{
+// redeploy{
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "rio-control-api",
   "main": "Worker.js",
